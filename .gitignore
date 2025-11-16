@@ -1,0 +1,11 @@
+# Python standard ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+.venv/
+build/
+dist/
+*.egg-info
